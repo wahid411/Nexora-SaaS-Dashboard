@@ -1,0 +1,11 @@
+﻿NEXORA - SINGLE END PRODUCT LICENSE
+
+1. You may use this template for one personal or commercial end product.
+2. You may customize and modify the source code.
+3. You may use the template for client projects.
+4. You may not resell, redistribute, share, or sublicense the original template or its source files.
+5. You may not claim the original template as your own creation.
+
+This license does not transfer ownership of the original template.
+
+Copyright (c) 2026 Nexora
